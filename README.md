@@ -69,7 +69,7 @@ Metrics are computed in the backend and returned with every response.
 The project follows a clear separation of concerns between **API**, **data ingestion**, **vector storage**, and **user interface**, making it easy to understand, maintain, and extend.
 
 ## 📂 Project Structure
-
+```text
 AI-ASSISTANT-KNOWLEDGE/
 ├── app/
 │   ├── main.py              # FastAPI entrypoint (REST API)
