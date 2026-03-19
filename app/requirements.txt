@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+
+langchain
+langchain-community
+langchain-openai
+langchain-core
+
+
+faiss-cpu
+unstructured
+tiktoken
+openai
+langchain-text-splitters
